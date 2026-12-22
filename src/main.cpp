@@ -1,9 +1,9 @@
 #include <Arduino.h>
 
-#include "sdCard.h" // I'm concerned by this library's use of Serial.begin
-#include "ModBusj.h"
-#include "INA219j.h"
-#include "BMP280.h"
+#include "judahSdCard.h" // I'm concerned by this library's use of Serial.begin
+#include "judahModBus.h"
+#include "judahINA219.h"
+#include "judahBMP280.h"
 
 // measurement types: time, DC voltage, DC current, AC voltage, AC current, temperature
 const int MEASURMENT_TYPES = 6; 
@@ -11,7 +11,7 @@ const int MEASURMENT_TYPES = 6;
 // each index of the array is a different data measurement 
 uint16_t myRegisters[MEASURMENT_TYPES] = {0}; 
 
-char *FILE_NAME = "Net485_Data.csv"; // Change to whatever file name and type you want
+char *FILE_NAME = "Node485_Data.csv"; // Change to whatever file name and type you want
 
 void setup () {
     // slave id is the id of this Node485 module used in ModBus commmunication
