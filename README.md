@@ -1,6 +1,5 @@
 # Node485
-An STM32 based project that takes power related measurments, stores them, and sends the data
-to a control station via Modbus.
+Custom PCB and firmware for measuring AC/DC voltage, current, and temperature. Logs telemetry locally to an SD card and transmits real-time data over a wired Modbus connection.
 ## Project Overview
 Status: Early development (v0.4)
 
